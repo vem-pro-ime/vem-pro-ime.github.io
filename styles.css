@@ -1,5 +1,5 @@
 /* =========================================================
-   Vem pro IME · página inicial da comissão de divulgação
+   Vem pro IME · página inicial da Comissão de Divulgação dos Cursos de Graduação do Instituto de Matemática e Estatística da UFU
    ========================================================= */
 
 :root {
@@ -79,8 +79,8 @@ a { color: inherit; }
   background: linear-gradient(135deg, var(--lime), var(--cyan));
 }
 .brand-mark svg { width: 20px; height: 20px; }
-.brand small { display: block; font-family: var(--font-mono); font-weight: 400; font-size: 11px; color: var(--dim); letter-spacing: 0; margin-top: 1px; }
-.top-link { color: var(--muted); font-size: 14px; font-weight: 600; text-decoration: none; display: inline-flex; gap: 6px; align-items: center; }
+.brand small { display: block; font-family: var(--font-mono); font-weight: 400; font-size: 11px; line-height: 1.5; color: var(--dim); letter-spacing: 0; margin-top: 2px; }
+.top-link { flex: none; white-space: nowrap; color: var(--muted); font-size: 14px; font-weight: 600; text-decoration: none; display: inline-flex; gap: 6px; align-items: center; }
 .top-link:hover { color: var(--text); }
 
 /* hero */

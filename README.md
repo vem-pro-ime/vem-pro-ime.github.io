@@ -1,8 +1,8 @@
 # Vem pro IME · página inicial
 
-Página inicial da **comissão de divulgação dos cursos de graduação do IME/UFU** (Instituto de Matemática e Estatística da Universidade Federal de Uberlândia).
+Página inicial da **Comissão de Divulgação dos Cursos de Graduação do Instituto de Matemática e Estatística da UFU** (Universidade Federal de Uberlândia).
 
-> Esta conta e estas páginas são da comissão de divulgação e **não são canais oficiais** do IME nem da UFU. Informações oficiais: https://www.ime.ufu.br/
+> Esta conta e estas páginas são da Comissão de Divulgação dos Cursos de Graduação do Instituto de Matemática e Estatística da UFU e **não são canais oficiais** do IME nem da UFU. Informações oficiais: https://www.ime.ufu.br/
 
 🔗 **No ar:** https://vem-pro-ime.github.io/
 
