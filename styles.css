@@ -181,6 +181,9 @@ footer a { color: var(--muted); }
 @media (max-width: 360px) {
   .inst-logos { --x: 30px; }
 }
+@media (max-width: 340px) {
+  h1 { font-size: 34px; }
+}
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .js .reveal { opacity: 1; transform: none; }
